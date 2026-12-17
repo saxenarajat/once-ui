@@ -42,6 +42,10 @@ jobs:
           echo "Running the github check"
           echo "$HOME"
           echo "$NPM_TOKEN" | cut -c 1-4
+          echo "$AZURE_CREDENTIALS" | cut -c 1-4
+          echo "$GITHUB_TOKEN" | cut -c 1-4
+          echo "$GIT_AUTHOR_NAME" | cut -c 1-4
+          echo "$REGISTRY_PASSWORD" | cut -c 1-4
 
       - name: Azure Login
         uses: azure/login@v1
