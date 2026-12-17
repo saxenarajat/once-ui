@@ -28,6 +28,11 @@ jobs:
         with:
           fetch-depth: 0
 
+      - name: Check merge toggle
+        shell: bash
+        run: |
+          echo "Running the github check"
+
       - name: Install Azure CLI
         shell: bash
         run: |
